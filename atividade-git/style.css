@@ -1,0 +1,37 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(90deg, #dd6c9b, #80138f);
+    color: rgb(207, 197, 197);
+    text-align: center;
+    margin-top: 100px;
+}
+
+button{
+    background-color: rgb(221, 16, 85);
+    border: none;
+    padding: 12px 25px;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+button:hover{
+    transform: scale(1.05);
+}
+nav{
+    margin-bottom: 50px;
+}
+
+a{
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    margin: 15px;
+    font-size: 20px;
+}
+
+a:hover{
+    color: rgb(214, 74, 116);
+}
+img {
+    width: 300px;
+    border-radius: 2px;
+}
